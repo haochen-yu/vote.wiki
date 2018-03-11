@@ -1,4 +1,4 @@
-### Tools
+# Tools
 ## Geth
 [Ethereum CLI](https://www.ethereum.org/cli)
 [Docs](https://github.com/ethereum/go-ethereum/wiki/Command-Line-Options)
@@ -16,7 +16,7 @@ Allows easy compile/deploy/interaction to the Ethereum Network
 [RinkebyEth](https://www.rinkeby.io/#explorer)
 Test Network.
 
-### Setup
+# Setup
 
 ## NPM and NodeJS
 Server will be on NodeJS, instruction link on the [Resource Page](https://github.com/haochen-yu/vote/wiki/Resources)
